@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --academy-green: #39A949;
+    --academy-green-dark: #2D8A3B;
+    --academy-navy: #152840;
+    --academy-navy-deep: #0A1624;
+    --academy-steel: #A2B8C7;
+  }
+
+  html {
+    font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Cairo', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+  }
+}
+
+/* Subtle architectural pitch line pattern for hero & visual containers */
+.pitch-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(21, 40, 64, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(21, 40, 64, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.dark .pitch-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(162, 184, 199, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(162, 184, 199, 0.06) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "أكاديمية دريمز لكرة القدم | Dreams Academy FC",
+  "description": "الموقع الرسمي لأكاديمية دريمز لكرة القدم — تطوير المواهب الكروية وبناء جيل رياضي متكامل وفق منهجية تدريبية احترافية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
