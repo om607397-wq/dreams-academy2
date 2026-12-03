@@ -31,10 +31,10 @@ export const siteContent: SiteContent = {
   // 1. الإعدادات والهوية العامة واللوجو والألوان
   // ==========================================================================
   general: {
-    academyName: {
-      ar: 'أكاديمية دريمز لكرة القدم',
-      en: 'Dreams Academy Football Club',
-    },
+academyName: {
+  ar: 'Dreams Academy لكرة القدم',
+  en: 'Dreams Academy Football Club',
+},
     shortName: {
       ar: 'أكاديمية دريمز',
       en: 'Dreams Academy',
