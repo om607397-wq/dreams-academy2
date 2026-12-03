@@ -316,7 +316,7 @@ coaches: [
   {
     id: 'coach-2',
     name: { ar: 'حازم مانجا', en: 'Hazem Manga' },
-    role: { ar: 'المدرب العام', en: 'Head Coach' },
+    role: { ar: 'المدير الفني للأكاديمية', en: 'Academy Technical Director', },
     responsibilities: {
       ar: 'الإشراف على العملية التدريبية ومتابعة أداء اللاعبين وتطوير مهاراتهم الفنية والبدنية، والعمل على تنفيذ الخطط التدريبية ورفع مستوى جميع المجموعات.',
       en: 'Overseeing the training process, monitoring player performance, developing technical and physical skills, and maintaining high training standards across all groups.',
