@@ -515,35 +515,77 @@ players: [
   // 9. معرض الأنشطة والمباريات والاحتفالات (Gallery)
   // ==========================================================================
   activitiesGallery: [
-    {
-      id: 'act-1',
-      title: {
-        ar: 'تدريبات الميدان الجماعية',
-        en: 'Group Field Training Session',
-      },
-      caption: {
-        ar: 'تجمع اللاعبين والمدربين قبل انطلاق الوحدة التدريبية المسائية.',
-        en: 'Players and coaches gathering before the evening training session.',
-      },
-      category: 'training',
-      featured: true,
-      imageUrl: '/images/gallery/training-group.jpeg',
+  {
+    id: 'act-1',
+    title: {
+      ar: 'تدريبات الميدان الجماعية',
+      en: 'Group Field Training Session',
     },
-    {
-      id: 'act-2',
-      title: {
-        ar: 'تجهيز الفريق للمباريات',
-        en: 'Matchday Squad Preparation',
-      },
-      caption: {
-        ar: 'لقطة جماعية للاعبي الأكاديمية جاهزين لخوض اللقاءات الودية.',
-        en: 'Academy squad lined up ahead of friendly match competition.',
-      },
-      category: 'matches',
-      featured: false,
-      imageUrl: '/images/gallery/match-preparation.jpeg',
+    caption: {
+      ar: 'تجمع اللاعبين والمدربين قبل انطلاق الوحدة التدريبية المسائية.',
+      en: 'Players and coaches gathering before the evening training session.',
     },
-  ],
+    category: 'training',
+    featured: true,
+    imageUrl: '/images/gallery/training-group.jpeg',
+  },
+  {
+    id: 'act-2',
+    title: {
+      ar: 'تجهيز الفريق للمباريات',
+      en: 'Matchday Squad Preparation',
+    },
+    caption: {
+      ar: 'لقطة جماعية للاعبي الأكاديمية جاهزين لخوض اللقاءات الودية.',
+      en: 'Academy squad lined up ahead of friendly match competition.',
+    },
+    category: 'matches',
+    featured: false,
+    imageUrl: '/images/gallery/match-preparation.jpeg',
+  },
+  {
+    id: 'act-3',
+    title: {
+      ar: 'تدريبات الأكاديمية',
+      en: 'Academy Training',
+    },
+    caption: {
+      ar: 'جانب من تدريبات لاعبي الأكاديمية.',
+      en: 'A glimpse of the academy players training.',
+    },
+    category: 'training',
+    featured: false,
+    imageUrl: '/images/gallery/1.jpeg',
+  },
+  {
+    id: 'act-4',
+    title: {
+      ar: 'تطوير مهارات اللاعبين',
+      en: 'Players Skills Development',
+    },
+    caption: {
+      ar: 'لقطات من تدريبات تطوير مهارات اللاعبين.',
+      en: 'Moments from the players skills development sessions.',
+    },
+    category: 'training',
+    featured: false,
+    imageUrl: '/images/gallery/2.jpeg',
+  },
+  {
+    id: 'act-5',
+    title: {
+      ar: 'أجواء التدريب',
+      en: 'Training Moments',
+    },
+    caption: {
+      ar: 'لحظات مميزة من يوم تدريبي داخل الأكاديمية.',
+      en: 'Special moments from a training day at the academy.',
+    },
+    category: 'training',
+    featured: false,
+    imageUrl: '/images/gallery/3.jpeg',
+  },
+],
 
   // ==========================================================================
   // 10. البرامج التدريبية (Training Programs)
@@ -645,7 +687,7 @@ parentsReviews: [
     imageUrl: '/images/reviews/3.jpeg',
     caption: {
       ar: 'تجربة أحد أولياء الأمور مع الأكاديمية',
-      en: 'A parent's experience with the academy',
+      en: "A parent's experience with the academy",
     },
   },
   {
@@ -653,7 +695,7 @@ parentsReviews: [
     imageUrl: '/images/reviews/4.jpeg',
     caption: {
       ar: 'رأي أحد أولياء الأمور في مستوى التدريب',
-      en: 'A parent's feedback on the training quality',
+      en: "A parent's feedback on the training quality",
     },
   },
   {
@@ -661,7 +703,7 @@ parentsReviews: [
     imageUrl: '/images/reviews/5.jpeg',
     caption: {
       ar: 'رسالة تقدير من ولي أمر أحد اللاعبين',
-      en: 'A parent's message of appreciation',
+      en: "A parent's message of appreciation",
     },
   },
   {
@@ -704,3 +746,4 @@ contact: {
   },
 },
 
+};
