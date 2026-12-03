@@ -297,140 +297,186 @@ export const siteContent: SiteContent = {
   // ==========================================================================
   // 6. الجهاز الفني والمدربون (Coaches)
   // ==========================================================================
-  coaches: [
-    {
-      id: 'coach-1',
-      name: { ar: '[الاسم الكامل — المدرب 1]', en: '[Full Name — Coach 1]' },
-      role: { ar: 'المدير الفني / مدرب بالأكاديمية', en: 'Technical Director / Coach' },
-      responsibilities: {
-        ar: 'الإشراف على الوحدات التدريبية الميدانية وتطوير المهارات الفردية والجماعية.',
-        en: 'Supervising field training sessions and player tactical development.',
-      },
-      bio: {
-        ar: 'عضو الجهاز الفني بأكاديمية دريمز لكرة القدم.',
-        en: 'Member of the Dreams Academy coaching staff.',
-      },
-      imageUrl: '/images/coaches/coach-1.jpeg',
+
+coaches: [
+  {
+    id: 'coach-1',
+    name: { ar: 'أحمد حسن', en: 'Ahmed Hassan' },
+    role: { ar: 'رئيس الأكاديمية', en: 'Academy President' },
+    responsibilities: {
+      ar: 'قيادة الأكاديمية والإشراف على رؤيتها وتطوير منظومتها الإدارية والفنية، والعمل على توفير بيئة تدريبية متميزة تساعد اللاعبين على التطور وصناعة جيل واعد.',
+      en: 'Leading the academy and overseeing its vision, administrative and technical development, while creating an outstanding training environment that supports player growth.',
     },
-    {
-      id: 'coach-2',
-      name: { ar: '[الاسم الكامل — المدرب 2]', en: '[Full Name — Coach 2]' },
-      role: { ar: 'مدرب بالأكاديمية', en: 'Academy Coach' },
-      responsibilities: {
-        ar: 'قيادة التدريبات الفنية والتكتيكية ومتابعة الأداء البدني للاعبين.',
-        en: 'Leading technical drills and monitoring physical conditioning.',
-      },
-      bio: {
-        ar: 'عضو الجهاز الفني بأكاديمية دريمز لكرة القدم.',
-        en: 'Member of the Dreams Academy coaching staff.',
-      },
-      imageUrl: '/images/coaches/coach-2.jpeg',
+    bio: {
+      ar: 'رئيس أكاديمية دريمز لكرة القدم والمسؤول عن قيادة وتطوير منظومة الأكاديمية.',
+      en: 'President of Dreams Academy Football Club, responsible for leading and developing the academy.',
     },
-    {
-      id: 'coach-3',
-      name: { ar: '[الاسم الكامل — المدربة 3]', en: '[Full Name — Coach 3]' },
-      role: { ar: 'مدربة وإدارية بالأكاديمية', en: 'Coach & Coordinator' },
-      responsibilities: {
-        ar: 'الإشراف على التدريبات الميدانية وتنظيم المجموعات ومتابعة اللاعبين.',
-        en: 'Overseeing pitch sessions, group coordination, and player attendance.',
-      },
-      bio: {
-        ar: 'عضو الجهاز الفني والإداري بأكاديمية دريمز.',
-        en: 'Member of the Dreams Academy coaching and administrative team.',
-      },
-      imageUrl: '/images/coaches/coach-3.jpeg',
+    imageUrl: '/images/coaches/coach-1.jpeg',
+  },
+  {
+    id: 'coach-2',
+    name: { ar: 'حازم مانجا', en: 'Hazem Manga' },
+    role: { ar: 'المدرب العام', en: 'Head Coach' },
+    responsibilities: {
+      ar: 'الإشراف على العملية التدريبية ومتابعة أداء اللاعبين وتطوير مهاراتهم الفنية والبدنية، والعمل على تنفيذ الخطط التدريبية ورفع مستوى جميع المجموعات.',
+      en: 'Overseeing the training process, monitoring player performance, developing technical and physical skills, and maintaining high training standards across all groups.',
     },
-    {
-      id: 'coach-4',
-      name: { ar: '[الاسم الكامل — المدربة 4]', en: '[Full Name — Coach 4]' },
-      role: { ar: 'مدربة بالأكاديمية', en: 'Academy Coach' },
-      responsibilities: {
-        ar: 'تنفيذ الحصص الأساسية وتنمية التوافق الحركي والروح الرياضية.',
-        en: 'Delivering foundational skill drills and promoting team spirit.',
-      },
-      bio: {
-        ar: 'عضو الجهاز الفني بأكاديمية دريمز لكرة القدم.',
-        en: 'Member of the Dreams Academy coaching staff.',
-      },
-      imageUrl: '/images/coaches/coach-4.jpeg',
+    bio: {
+      ar: 'المدرب العام بأكاديمية دريمز لكرة القدم والمسؤول عن متابعة وتطوير المنظومة التدريبية.',
+      en: 'Head Coach at Dreams Academy, responsible for supervising and developing the academy training program.',
     },
-    {
-      id: 'coach-5',
-      name: { ar: '[الاسم الكامل — المدربة 5]', en: '[Full Name — Coach 5]' },
-      role: { ar: 'مدربة وإدارية بالأكاديمية', en: 'Coach & Operations' },
-      responsibilities: {
-        ar: 'متابعة التجهيزات التدريبية وتنسيق الأنشطة والمباريات الودية.',
-        en: 'Managing training logistics and coordinating academy match events.',
-      },
-      bio: {
-        ar: 'عضو الجهاز الفني والإداري بأكاديمية دريمز.',
-        en: 'Member of the Dreams Academy coaching and operations team.',
-      },
-      imageUrl: '/images/coaches/coach-5.jpeg',
+    imageUrl: '/images/coaches/coach-2.jpeg',
+  },
+  {
+    id: 'coach-3',
+    name: { ar: 'كابتن نغم', en: 'Captain Nagham' },
+    role: { ar: 'مسؤولة المجموعة الكبيرة', en: 'Senior Squad Supervisor' },
+    responsibilities: {
+      ar: 'الإشراف على المجموعة الكبيرة ومتابعة انتظام اللاعبين ومستواهم، والتنسيق مع الجهاز الفني لضمان سير التدريبات وتحقيق أفضل تطور ممكن للاعبين.',
+      en: 'Supervising the senior squad, monitoring player attendance and development, and coordinating with the coaching staff to ensure effective training sessions.',
     },
-  ],
+    bio: {
+      ar: 'مسؤولة المجموعة الكبيرة بأكاديمية دريمز لكرة القدم.',
+      en: 'Senior Squad Supervisor at Dreams Academy Football Club.',
+    },
+    imageUrl: '/images/coaches/coach-3.jpeg',
+  },
+  {
+    id: 'coach-4',
+    name: { ar: 'كابتن فاطمة', en: 'Captain Fatma' },
+    role: { ar: 'مسؤولة مجموعة الكيدز', en: 'Kids Squad Supervisor' },
+    responsibilities: {
+      ar: 'الإشراف على مجموعة الكيدز ومتابعة اللاعبين الصغار، والمساعدة في تنمية مهاراتهم الأساسية وتعليمهم مبادئ كرة القدم في بيئة تدريبية إيجابية.',
+      en: 'Supervising the kids squad and helping young players develop their fundamental football skills in a positive and supportive training environment.',
+    },
+    bio: {
+      ar: 'مسؤولة مجموعة الكيدز بأكاديمية دريمز لكرة القدم.',
+      en: 'Kids Squad Supervisor at Dreams Academy Football Club.',
+    },
+    imageUrl: '/images/coaches/coach-4.jpeg',
+  },
+  {
+    id: 'coach-5',
+    name: { ar: 'كابتن نور', en: 'Captain Nour' },
+    role: { ar: 'المديرة الإدارية للأكاديمية', en: 'Academy Administrative Manager' },
+    responsibilities: {
+      ar: 'الإشراف على الشؤون الإدارية وتنظيم العمل اليومي بالأكاديمية، ومتابعة التواصل والتنسيق مع اللاعبين وأولياء الأمور لضمان سير العمل بكفاءة.',
+      en: 'Managing the academy administrative operations, organizing daily activities, and coordinating communication with players and parents to ensure smooth operations.',
+    },
+    bio: {
+      ar: 'المديرة الإدارية لأكاديمية دريمز لكرة القدم والمسؤولة عن تنظيم ومتابعة الشؤون الإدارية.',
+      en: 'Administrative Manager at Dreams Academy Football Club, responsible for organizing and overseeing academy operations.',
+    },
+    imageUrl: '/images/coaches/coach-5.jpeg',
+  },
+],
+
 
   // ==========================================================================
   // 7. اللاعبون (Players)
   // ==========================================================================
-  players: [
-    {
-      id: 'player-1',
-      name: { ar: '[اسم اللاعب — 1]', en: '[Player Name — 1]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '',
-      imageUrl: '/images/players/player-1.jpeg',
-    },
-    {
-      id: 'player-2',
-      name: { ar: '[اسم اللاعب — قميص 7]', en: '[Player Name — #7]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '7',
-      imageUrl: '/images/players/player-2-jersey-7.jpeg',
-    },
-    {
-      id: 'player-3',
-      name: { ar: '[اسم اللاعب — قميص 10]', en: '[Player Name — #10]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '10',
-      imageUrl: '/images/players/player-3-jersey-10.jpeg',
-    },
-    {
-      id: 'player-4',
-      name: { ar: '[اسم اللاعب — قميص 12]', en: '[Player Name — #12]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '12',
-      imageUrl: '/images/players/player-4-jersey-12.jpeg',
-    },
-    {
-      id: 'player-5',
-      name: { ar: '[اسم اللاعب — قميص 2]', en: '[Player Name — #2]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '2',
-      imageUrl: '/images/players/player-5-jersey-2.jpeg',
-    },
-    {
-      id: 'player-6',
-      name: { ar: '[اسم اللاعب — قميص 5]', en: '[Player Name — #5]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '5',
-      imageUrl: '/images/players/player-6-jersey-5.jpeg',
-    },
-    {
-      id: 'player-7',
-      name: { ar: '[اسم اللاعب — قميص 15]', en: '[Player Name — #15]' },
-      ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
-      position: { ar: '[المركز]', en: '[Position]' },
-      jerseyNumber: '15',
-      imageUrl: '/images/players/player-7-jersey-15.jpeg',
-    },
-  ],
+  
+players: [
+  {
+    id: 'player-1',
+    name: { ar: 'أحمد علي', en: 'Ahmed Ali' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/ahmed ali.jpeg',
+  },
+  {
+    id: 'player-2',
+    name: { ar: 'أحمد عصام', en: 'Ahmed Essam' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/ahmed essam.jpeg',
+  },
+  {
+    id: 'player-3',
+    name: { ar: 'أسر', en: 'Aser' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/aser.jpeg',
+  },
+  {
+    id: 'player-4',
+    name: { ar: 'فارس', en: 'Fares' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/fares.jpeg',
+  },
+  {
+    id: 'player-5',
+    name: { ar: 'كركر', en: 'Karkr' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/karkr.jpeg',
+  },
+  {
+    id: 'player-6',
+    name: { ar: 'محمود', en: 'Mahmoud' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/mahmoud.jpeg',
+  },
+  {
+    id: 'player-7',
+    name: { ar: 'ميدو', en: 'Mido' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/mido.jpeg',
+  },
+  {
+    id: 'player-8',
+    name: { ar: 'محمد عصام', en: 'Mohamed Essam' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/mohamed essam.jpeg',
+  },
+  {
+    id: 'player-9',
+    name: { ar: 'عبيدة', en: 'Obaida' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/obaida.jpeg',
+  },
+  {
+    id: 'player-10',
+    name: { ar: 'ريل', en: 'Reel' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/reel.jpeg',
+  },
+  {
+    id: 'player-11',
+    name: { ar: 'سالم', en: 'Salem' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/salem.jpeg',
+  },
+  {
+    id: 'player-12',
+    name: { ar: 'سليم', en: 'Selim' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/selim.jpeg',
+  },
+  {
+    id: 'player-13',
+    name: { ar: 'سولي', en: 'Soly' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/soly.jpeg',
+  },
+  {
+    id: 'player-14',
+    name: { ar: 'ياسين', en: 'Yassin' },
+    ageGroup: { ar: 'أكاديمية دريمز', en: 'Dreams Academy' },
+    jerseyNumber: '',
+    imageUrl: '/images/players/yassin.jpeg',
+  },
+],
+
 
   // ==========================================================================
   // 8. الصور الجماعية للفريق (Full Team Photographs)
@@ -576,34 +622,85 @@ export const siteContent: SiteContent = {
   //   caption: { ar: 'رسالة ولي أمر اللاعب أحمد', en: 'Message from Ahmed’s parent' },
   // }
   // ==========================================================================
-  parentsReviews: [],
+
+parentsReviews: [
+  {
+    id: 'rev-1',
+    imageUrl: '/images/reviews/1.jpeg',
+    caption: {
+      ar: 'رأي ولي أمر من أولياء أمور الأكاديمية',
+      en: 'Feedback from a Dreams Academy parent',
+    },
+  },
+  {
+    id: 'rev-2',
+    imageUrl: '/images/reviews/2.jpeg',
+    caption: {
+      ar: 'رسالة شكر وتقدير للأكاديمية',
+      en: 'A message of appreciation for the academy',
+    },
+  },
+  {
+    id: 'rev-3',
+    imageUrl: '/images/reviews/3.jpeg',
+    caption: {
+      ar: 'تجربة أحد أولياء الأمور مع الأكاديمية',
+      en: 'A parent's experience with the academy',
+    },
+  },
+  {
+    id: 'rev-4',
+    imageUrl: '/images/reviews/4.jpeg',
+    caption: {
+      ar: 'رأي أحد أولياء الأمور في مستوى التدريب',
+      en: 'A parent's feedback on the training quality',
+    },
+  },
+  {
+    id: 'rev-5',
+    imageUrl: '/images/reviews/5.jpeg',
+    caption: {
+      ar: 'رسالة تقدير من ولي أمر أحد اللاعبين',
+      en: 'A parent's message of appreciation',
+    },
+  },
+  {
+    id: 'rev-6',
+    imageUrl: '/images/reviews/6.jpeg',
+    caption: {
+      ar: 'من آراء أولياء أمور لاعبي دريمز',
+      en: 'Feedback from Dreams Academy parents',
+    },
+  },
+],
+
 
   // ==========================================================================
   // 13. بيانات التواصل والموقع والخريطة والسوشيال ميديا (Contact & Social)
   // ==========================================================================
-  contact: {
-    whatsappNumber: '201000000000',
-    phoneNumbers: ['+20 100 000 0000', '+20 111 000 0000'],
-    email: 'info@dreams-academy.example',
-    address: {
-      ar: '[أدخل عنوان ملعب التدريب الكامل — المدينة / الحي / اسم المجمع الرياضي]',
-      en: '[Enter Training Ground Address — City / District / Sports Complex]',
-    },
-    locationDescription: {
-      ar: 'تقام التدريبات في ملعب مجهز بالنجيل الصناعي وإضاءة ليلية كاملة ومناطق انتظار مخصصة لأولياء الأمور.',
-      en: 'Training takes place on a floodlit artificial-turf pitch with dedicated parent viewing areas.',
-    },
-    workingHours: {
-      ar: 'يومياً من 4:00 عصراً حتى 10:00 مساءً',
-      en: 'Daily from 4:00 PM to 10:00 PM',
-    },
-    googleMapsEmbedUrl:
-      'https://maps.google.com/maps?q=Cairo%20Stadium&t=&z=13&ie=UTF8&iwloc=&output=embed',
-    googleMapsDirectionsUrl: 'https://maps.google.com/?q=Cairo+Stadium',
-    socialLinks: {
-      facebook: 'https://facebook.com',
-      instagram: 'https://instagram.com',
-      tiktok: 'https://tiktok.com',
-    },
+
+contact: {
+  whatsappNumber: '201278194274',
+  phoneNumbers: ['+201278194274'],
+
+  address: {
+    ar: 'ملعب الدولي، شارع مصطفى كامل، أمام 45، محافظة الإسكندرية، مصر',
+    en: 'Al Dawly Stadium, Mostafa Kamel Street, In Front of 45, Alexandria, Egypt',
   },
-};
+
+  locationDescription: {
+    ar: 'موقع تدريبات أكاديمية دريمز لكرة القدم بملعب الدولي، شارع مصطفى كامل، أمام 45، محافظة الإسكندرية.',
+    en: 'Dreams Academy Football Club training location at Al Dawly Stadium, Mostafa Kamel Street, in front of 45, Alexandria, Egypt.',
+  },
+
+  googleMapsEmbedUrl:
+    'https://maps.google.com/maps?q=31.255783,30.017193&z=16&output=embed',
+
+  googleMapsDirectionsUrl:
+    'https://maps.google.com/?q=31.255783,30.017193',
+
+  socialLinks: {
+    facebook: 'https://www.facebook.com/profile.php?id=61556806379997',
+  },
+},
+
