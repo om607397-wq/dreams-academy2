@@ -616,44 +616,46 @@ players: [
   // ==========================================================================
   // 11. الإنجازات والمحطات (Achievements)
   // ==========================================================================
-  achievements: [
-    {
-      id: 'ach-1',
-      year: '2023',
-      title: {
-        ar: 'تأسيس الأكاديمية وانطلاق المنهج التدريبي',
-        en: 'Academy Founding & Training Standard',
-      },
-      description: {
-        ar: 'بداية مسيرة أكاديمية دريمز في إعداد المواهب الكروية وفق أسس تربوية وفنية منظمة.',
-        en: 'Launch of Dreams Academy dedicated to structured youth football development.',
-      },
+
+achievements: [
+  {
+    id: 'ach-1',
+    year: '2014',
+    title: {
+      ar: 'المركز الأول – دوري سوبر ستار',
+      en: '1st Place – Super Star League',
     },
-    {
-      id: 'ach-2',
-      year: '—',
-      title: {
-        ar: '[إنجاز أو بطولة قابلة للتعديل]',
-        en: '[Editable Tournament or Milestone]',
-      },
-      description: {
-        ar: 'يمكنك تعديل هذا السجل أو إضافة البطولات والشهادات الحقيقية من ملف المحتوى.',
-        en: 'Edit or add verified club tournaments and milestones in src/data/siteContent.ts.',
-      },
+    description: {
+      ar: 'إنجاز مميز لأكاديمية دريمز بتحقيق المركز الأول في دوري سوبر ستار، ليكون خطوة مهمة في مسيرة التميز والمنافسة الرياضية.',
+      en: 'A remarkable achievement for Dreams Academy, securing first place in the Super Star League and marking an important milestone in its competitive journey.',
     },
-    {
-      id: 'ach-3',
-      year: '—',
-      title: {
-        ar: '[مشاركة رياضية قابلة للتعديل]',
-        en: '[Editable Participation Milestone]',
-      },
-      description: {
-        ar: 'مساحة مخصصة لتوثيق المشاركات الرسمية والودية وتخريج اللاعبين للأندية.',
-        en: 'Dedicated slot for documenting official competitions and player club graduations.',
-      },
+  },
+  {
+    id: 'ach-2',
+    year: '2014',
+    title: {
+      ar: 'المركز الأول – دوري عريف',
+      en: '1st Place – Arif League',
     },
-  ],
+    description: {
+      ar: 'تتويج مستحق بالمركز الأول في دوري عريف، يعكس جهود اللاعبين وروح الفريق والعمل المستمر داخل الأكاديمية.',
+      en: 'A well-deserved first-place finish in Arif League, reflecting the players’ dedication, teamwork, and continuous development.',
+    },
+  },
+  {
+    id: 'ach-3',
+    year: '2014/2015',
+    title: {
+      ar: 'المركز الثالث – بطولة العلمين',
+      en: '3rd Place – El Alamein Championship',
+    },
+    description: {
+      ar: 'تحقيق المركز الثالث في بطولة العلمين، بمشاركة منافسات من داخل مصر وخارجها، في تجربة رياضية مميزة أكسبت اللاعبين خبرات تنافسية مهمة.',
+      en: 'Achieving third place in the El Alamein Championship, featuring participation from teams inside and outside Egypt, providing players with valuable competitive experience.',
+    },
+  },
+],
+
 
   // ==========================================================================
   // 12. آراء أولياء الأمور - لقطات شاشة (Parents' Reviews)
