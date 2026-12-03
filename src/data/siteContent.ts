@@ -36,7 +36,7 @@ academyName: {
   en: 'Dreams Academy Football Club',
 },
     shortName: {
-      ar: 'أكاديمية دريمز',
+      ar: 'Dreams Academy',
       en: 'Dreams Academy',
     },
     clubSubtitleEn: 'FOOTBALL CLUB',
