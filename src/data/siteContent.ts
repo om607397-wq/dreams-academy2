@@ -716,6 +716,38 @@ parentsReviews: [
       en: 'Feedback from Dreams Academy parents',
     },
   },
+    {
+    id: 'rev-6',
+    imageUrl: '/images/reviews/7.jpeg',
+    caption: {
+      ar: 'من آراء أولياء أمور لاعبي دريمز',
+      en: 'Feedback from Dreams Academy parents',
+    },
+  },
+    {
+    id: 'rev-6',
+    imageUrl: '/images/reviews/8.jpeg',
+    caption: {
+      ar: 'من آراء أولياء أمور لاعبي دريمز',
+      en: 'Feedback from Dreams Academy parents',
+    },
+  },
+    {
+    id: 'rev-6',
+    imageUrl: '/images/reviews/9.jpeg',
+    caption: {
+      ar: 'من آراء أولياء أمور لاعبي دريمز',
+      en: 'Feedback from Dreams Academy parents',
+    },
+  },
+    {
+    id: 'rev-6',
+    imageUrl: '/images/reviews/10.jpeg',
+    caption: {
+      ar: 'من آراء أولياء أمور لاعبي دريمز',
+      en: 'Feedback from Dreams Academy parents',
+    },
+  },
 ],
 
 
