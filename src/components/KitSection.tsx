@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Expand, MessageCircle, Shirt, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Expand, MessageCircle, Shirt, X } from 'lucide-react';
 import type { Language, SiteContent } from '../types/siteContent';
 import { academyKitData, type KitCategory } from '../data/kitContent';
 import { getText, sanitizeExternalUrl } from '../utils/urlSafety';
@@ -11,9 +11,18 @@ interface KitSectionProps {
   lang: Language;
 }
 
+type KitItem = (typeof academyKitData.items)[number] & { extraImages?: string[] };
+
+// الصورة الأساسية أولاً، وبعدها أي صور إضافية من kitContent.ts
+const getItemImages = (item: KitItem) => [
+  sanitizeExternalUrl(item.imageUrl),
+  ...(item.extraImages ?? []).map((url) => sanitizeExternalUrl(url)).filter(Boolean),
+];
+
 export const KitSection: React.FC<KitSectionProps> = ({ content, lang }) => {
   const [activeCategory, setActiveCategory] = useState<KitCategory>('all');
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
+  const [slides, setSlides] = useState<Record<string, number>>({});
 
   const filterTabs: Array<{ id: KitCategory; label: string }> = [
     { id: 'all', label: lang === 'ar' ? 'الكل' : 'All' },
@@ -28,21 +37,34 @@ export const KitSection: React.FC<KitSectionProps> = ({ content, lang }) => {
     return filterTabs.filter((tab) => tab.id === 'all' || usedCategories.has(tab.id));
   }, []);
 
-  const filteredItems = useMemo(() => {
+  const filteredItems: KitItem[] = useMemo(() => {
     if (activeCategory === 'all') return academyKitData.items;
     return academyKitData.items.filter((item) => item.category === activeCategory);
   }, [activeCategory]);
+
+  const activeItem = lightboxIdx !== null ? filteredItems[lightboxIdx] : null;
+  const activeImages = activeItem ? getItemImages(activeItem) : [];
+  const activeSlide = activeItem ? (slides[String(activeItem.id)] ?? 0) : 0;
+
+  const goToSlide = (itemId: string, index: number, total: number) => {
+    setSlides((prev) => ({ ...prev, [itemId]: (index + total) % total }));
+  };
 
   useEffect(() => {
     if (lightboxIdx === null) return;
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setLightboxIdx(null);
+      if (!activeItem || activeImages.length < 2) return;
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+        const nextKey = lang === 'ar' ? 'ArrowLeft' : 'ArrowRight';
+        const step = e.key === nextKey ? 1 : -1;
+        goToSlide(String(activeItem.id), activeSlide + step, activeImages.length);
+      }
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [lightboxIdx]);
+  }, [lightboxIdx, activeItem, activeSlide, activeImages.length, lang]);
 
-  const activeItem = lightboxIdx !== null ? filteredItems[lightboxIdx] : null;
   const cleanWhatsapp = content.contact.whatsappNumber.replace(/\D/g, '');
 
   const buildOrderWhatsappUrl = (itemName: string) => {
@@ -51,6 +73,50 @@ export const KitSection: React.FC<KitSectionProps> = ({ content, lang }) => {
         ? `السلام عليكم، أرغب في الاستفسار أو حجز (${itemName}) من تجهيزات الأكاديمية.`
         : `Hello, I would like to inquire about ordering (${itemName}) from the academy kit.`;
     return `https://wa.me/${cleanWhatsapp}?text=${encodeURIComponent(msg)}`;
+  };
+
+  // أسهم ومؤشرات التنقل (تُستخدم في الكارت وفي المعاينة الكبيرة)
+  const renderSliderControls = (itemId: string, current: number, total: number) => {
+    if (total < 2) return null;
+    const PrevIcon = lang === 'ar' ? ChevronRight : ChevronLeft;
+    const NextIcon = lang === 'ar' ? ChevronLeft : ChevronRight;
+    const arrowClass =
+      'absolute top-1/2 flex h-9 w-9 -translate-y-1/2 items-center justify-center rounded-full bg-[#152840]/85 text-white transition-colors hover:bg-[var(--academy-green)] focus-visible:outline-2 focus-visible:outline-[var(--academy-green)]';
+
+    return (
+      <>
+        <button
+          type="button"
+          onClick={() => goToSlide(itemId, current - 1, total)}
+          aria-label={lang === 'ar' ? 'الصورة السابقة' : 'Previous image'}
+          className={`${arrowClass} start-3`}
+        >
+          <PrevIcon className="h-4 w-4" />
+        </button>
+        <button
+          type="button"
+          onClick={() => goToSlide(itemId, current + 1, total)}
+          aria-label={lang === 'ar' ? 'الصورة التالية' : 'Next image'}
+          className={`${arrowClass} end-3`}
+        >
+          <NextIcon className="h-4 w-4" />
+        </button>
+        <div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 items-center gap-1.5 rounded-full bg-[#152840]/70 px-2.5 py-1.5">
+          {Array.from({ length: total }, (_, i) => (
+            <button
+              key={i}
+              type="button"
+              onClick={() => goToSlide(itemId, i, total)}
+              aria-label={lang === 'ar' ? `الصورة ${i + 1}` : `Image ${i + 1}`}
+              aria-current={i === current}
+              className={`h-2 rounded-full transition-all ${
+                i === current ? 'w-5 bg-[var(--academy-green)]' : 'w-2 bg-white/70'
+              }`}
+            />
+          ))}
+        </div>
+      </>
+    );
   };
 
   return (
@@ -113,30 +179,44 @@ export const KitSection: React.FC<KitSectionProps> = ({ content, lang }) => {
               const catLabel = getText(item.categoryLabel, lang);
               const desc = getText(item.description, lang);
               const details = getText(item.details, lang);
-              const safeImg = sanitizeExternalUrl(item.imageUrl);
+              const images = getItemImages(item);
+              const current = slides[String(item.id)] ?? 0;
 
               return (
                 <article
                   key={item.id}
                   className="group flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white transition-colors hover:border-[var(--academy-green)]/60 dark:border-[#1E3552] dark:bg-[#13253B]"
                 >
-                  <button
-                    type="button"
-                    onClick={() => setLightboxIdx(idx)}
-                    className="relative w-full text-start focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--academy-green)]"
-                  >
-                    <EditablePhotoSlot
-                      imageUrl={safeImg}
-                      alt={name}
-                      placeholderTitle={name}
-                      placeholderSubtitle={catLabel}
-                      aspectClass="aspect-[4/3]"
-                      objectPositionClass="object-center"
-                    />
-                    <div className="pointer-events-none absolute top-3 end-3 flex h-8 w-8 items-center justify-center rounded-lg bg-[#152840]/85 text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
-                      <Expand className="h-4 w-4" />
-                    </div>
-                  </button>
+                  <div className="relative">
+                    <button
+                      type="button"
+                      onClick={() => setLightboxIdx(idx)}
+                      className="relative block w-full text-start focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--academy-green)]"
+                    >
+                      {images.map((src, i) => (
+                        <div
+                          key={`${item.id}-${i}`}
+                          aria-hidden={i !== current}
+                          className={`transition-[opacity,visibility] duration-500 ${
+                            i === 0 ? 'relative' : 'absolute inset-0'
+                          } ${i === current ? 'visible opacity-100' : 'invisible opacity-0'}`}
+                        >
+                          <EditablePhotoSlot
+                            imageUrl={src}
+                            alt={images.length > 1 ? `${name} (${i + 1})` : name}
+                            placeholderTitle={name}
+                            placeholderSubtitle={catLabel}
+                            aspectClass="aspect-[4/3]"
+                            objectPositionClass="object-center"
+                          />
+                        </div>
+                      ))}
+                      <div className="pointer-events-none absolute top-3 end-3 flex h-8 w-8 items-center justify-center rounded-lg bg-[#152840]/85 text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+                        <Expand className="h-4 w-4" />
+                      </div>
+                    </button>
+                    {renderSliderControls(String(item.id), current, images.length)}
+                  </div>
 
                   <div className="flex flex-1 flex-col justify-between p-5">
                     <div>
@@ -209,11 +289,15 @@ export const KitSection: React.FC<KitSectionProps> = ({ content, lang }) => {
                 <X className="h-4.5 w-4.5" />
               </button>
             </div>
-            <img
-              src={sanitizeExternalUrl(activeItem.imageUrl)}
-              alt={getText(activeItem.name, lang)}
-              className="max-h-[70vh] w-full bg-black object-contain"
-            />
+            <div className="relative bg-black">
+              <img
+                key={activeSlide}
+                src={activeImages[activeSlide]}
+                alt={getText(activeItem.name, lang)}
+                className={`${activeImages.length > 1 ? 'h-[60vh]' : ''} max-h-[70vh] w-full object-contain`}
+              />
+              {renderSliderControls(String(activeItem.id), activeSlide, activeImages.length)}
+            </div>
             <div className="flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 p-5 dark:border-[#1E3552]">
               <div>
                 <h3 className="font-display text-lg font-bold text-[#152840] dark:text-white">
