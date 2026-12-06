@@ -63,6 +63,27 @@ export const academyKitData: KitSectionData = {
       imageUrl: '/images/kit/suit.jpeg',
     },
     {
+  id: 'kit-official-2',
+  category: 'match_kit',
+  name: {
+    ar: 'الطقم الرسمي للأكاديمية (2)',
+    en: 'Official Academy Match Kit (2)',
+  },
+  categoryLabel: {
+    ar: 'طقم المباريات والتدريب',
+    en: 'Match & Training Kit',
+  },
+  description: {
+    ar: 'التصميم الثاني للطقم الرسمي للأكاديمية للمباريات والبطولات الرسمية.',
+    en: 'Second official academy matchday kit option for league games and tournaments.',
+  },
+  details: {
+    ar: 'متوفر بجميع المقاسات',
+    en: 'All youth sizes available',
+  },
+  imageUrl: '/images/kit/official-kit-2.jpg',
+},
+    {
       id: 'kit-tracksuit',
       category: 'tracksuit',
       name: {
