@@ -16,6 +16,7 @@ import { RegistrationSection } from './RegistrationSection';
 import { ContactSection } from './ContactSection';
 import { Footer } from './Footer';
 import { FloatingWhatsAppButton } from './FloatingWhatsAppButton';
+import { KitSection } from './KitSection';
 
 interface PublicSiteProps {
   content: SiteContent;
@@ -67,6 +68,7 @@ export const PublicSite: React.FC<PublicSiteProps> = ({
         <TeamPhotosSection content={content} lang={lang} />
         <GallerySection content={content} lang={lang} />
         <QuoteStripSection content={content} lang={lang} initialOffset={2} />
+        <KitSection content={content} lang={lang} />
         <ProgramsSection
           content={content}
           lang={lang}
