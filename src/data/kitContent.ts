@@ -42,11 +42,11 @@ export const academyKitData: KitSectionData = {
   },
   items: [
     {
-      id: 'kit-official',
+      id: 'kit-official-1',
       category: 'match_kit',
       name: {
-        ar: 'الطقم الرسمي للأكاديمية',
-        en: 'Official Academy Match Kit',
+        ar: 'الطقم الرسمي للأكاديمية (1)',
+        en: 'Official Academy Match Kit (1)',
       },
       categoryLabel: {
         ar: 'طقم المباريات والتدريب',
@@ -60,29 +60,29 @@ export const academyKitData: KitSectionData = {
         ar: 'متوفر بجميع المقاسات',
         en: 'All youth sizes available',
       },
-      imageUrl: '/images/kit/suit.jpeg',
+      imageUrl: '/images/kit/official-kit.jpg',
     },
     {
-  id: 'kit-official-2',
-  category: 'match_kit',
-  name: {
-    ar: 'الطقم الرسمي للأكاديمية (2)',
-    en: 'Official Academy Match Kit (2)',
-  },
-  categoryLabel: {
-    ar: 'طقم المباريات والتدريب',
-    en: 'Match & Training Kit',
-  },
-  description: {
-    ar: 'التصميم الثاني للطقم الرسمي للأكاديمية للمباريات والبطولات الرسمية.',
-    en: 'Second official academy matchday kit option for league games and tournaments.',
-  },
-  details: {
-    ar: 'متوفر بجميع المقاسات',
-    en: 'All youth sizes available',
-  },
-  imageUrl: '/images/kit/official-kit-2.jpg',
-},
+      id: 'kit-official-2',
+      category: 'match_kit',
+      name: {
+        ar: 'الطقم الرسمي للأكاديمية (2)',
+        en: 'Official Academy Match Kit (2)',
+      },
+      categoryLabel: {
+        ar: 'طقم المباريات والتدريب',
+        en: 'Match & Training Kit',
+      },
+      description: {
+        ar: 'التصميم الثاني للطقم الرسمي للأكاديمية للمباريات والبطولات الرسمية.',
+        en: 'Second official academy matchday kit option for league games and tournaments.',
+      },
+      details: {
+        ar: 'متوفر بجميع المقاسات',
+        en: 'All youth sizes available',
+      },
+      imageUrl: '/images/kit/official-kit-2.jpg',
+    },
     {
       id: 'kit-tracksuit',
       category: 'tracksuit',
@@ -102,7 +102,7 @@ export const academyKitData: KitSectionData = {
         ar: 'خامة عملية مريحة',
         en: 'Lightweight athletic fabric',
       },
-      imageUrl: '/images/kit/tring.jpeg',
+      imageUrl: '/images/kit/training-suit.jpg',
     },
     {
       id: 'kit-bag',
@@ -123,7 +123,7 @@ export const academyKitData: KitSectionData = {
         ar: 'مقسمة لحفظ الأحذية والأدوات',
         en: 'Dedicated boot compartment',
       },
-      imageUrl: '/images/kit/bag.jpeg',
+      imageUrl: '/images/kit/academy-bag.jpg',
     },
   ],
 };
