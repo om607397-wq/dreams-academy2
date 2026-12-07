@@ -264,7 +264,7 @@ academyName: {
         en: 'Fill in the player details below to prepare and send your registration request directly via WhatsApp.',
       },
       step1: {
-        ar: 'تُجهَّز رسالة الطلب وتُفتح محادثة واتساب الرسمية للأكاديمية تلقائياً.',
+        ar: 'تُجهَّز رسالة الطلب وتُفتح محادثة واتساب الرسمية للأكاديمية تلقائياً.',
         en: 'Your formatted request opens directly in the official academy WhatsApp chat.',
       },
       step2: {
@@ -512,7 +512,8 @@ players: [
   ],
 
   // ==========================================================================
-  // 9. معرض الأنشطة والمباريات والاحتفالات (Gallery)
+  // 9. معرض ملعب الأكاديمية والمباريات (Gallery)
+  // الصور بتتحط في: public/images/gallery/
   // ==========================================================================
   activitiesGallery: [
   {
@@ -584,6 +585,134 @@ players: [
     category: 'training',
     featured: false,
     imageUrl: '/images/gallery/3.jpeg',
+  },
+  // ---- صور ملعب الأكاديمية الجديدة (5 صور) ----
+  {
+    id: 'act-6',
+    title: {
+      ar: 'ملعب الأكاديمية',
+      en: 'Academy Pitch',
+    },
+    caption: {
+      ar: 'لقطة من ملعب تدريب الأكاديمية.',
+      en: 'A view of the academy training pitch.',
+    },
+    category: 'events',
+    featured: false,
+    imageUrl: '/images/gallery/pitch-1.jpeg',
+  },
+  {
+    id: 'act-7',
+    title: {
+      ar: 'ملعب الأكاديمية',
+      en: 'Academy Pitch',
+    },
+    caption: {
+      ar: 'لقطة من ملعب تدريب الأكاديمية.',
+      en: 'A view of the academy training pitch.',
+    },
+    category: 'events',
+    featured: false,
+    imageUrl: '/images/gallery/pitch-2.jpeg',
+  },
+  {
+    id: 'act-8',
+    title: {
+      ar: 'ملعب الأكاديمية',
+      en: 'Academy Pitch',
+    },
+    caption: {
+      ar: 'لقطة من ملعب تدريب الأكاديمية.',
+      en: 'A view of the academy training pitch.',
+    },
+    category: 'events',
+    featured: false,
+    imageUrl: '/images/gallery/pitch-3.jpeg',
+  },
+  {
+    id: 'act-9',
+    title: {
+      ar: 'ملعب الأكاديمية',
+      en: 'Academy Pitch',
+    },
+    caption: {
+      ar: 'لقطة من ملعب تدريب الأكاديمية.',
+      en: 'A view of the academy training pitch.',
+    },
+    category: 'events',
+    featured: false,
+    imageUrl: '/images/gallery/pitch-4.jpeg',
+  },
+  {
+    id: 'act-10',
+    title: {
+      ar: 'ملعب الأكاديمية',
+      en: 'Academy Pitch',
+    },
+    caption: {
+      ar: 'لقطة من ملعب تدريب الأكاديمية.',
+      en: 'A view of the academy training pitch.',
+    },
+    category: 'events',
+    featured: false,
+    imageUrl: '/images/gallery/pitch-5.jpeg',
+  },
+  // ---- الجوائز (4 صور) ----
+  {
+    id: 'act-11',
+    title: {
+      ar: 'درع دوري أبطال عريف',
+      en: 'Arif Champions League Shield',
+    },
+    caption: {
+      ar: 'درع من دوري أبطال عريف.',
+      en: 'A shield from the Arif Champions League.',
+    },
+    category: 'celebrations',
+    featured: false,
+    imageUrl: '/images/gallery/award-1.jpeg',
+  },
+  {
+    id: 'act-12',
+    title: {
+      ar: 'درع دوري أبطال عريف',
+      en: 'Arif Champions League Shield',
+    },
+    caption: {
+      ar: 'درع من دوري أبطال عريف.',
+      en: 'A shield from the Arif Champions League.',
+    },
+    category: 'celebrations',
+    featured: false,
+    imageUrl: '/images/gallery/award-2.jpeg',
+  },
+  {
+    id: 'act-13',
+    title: {
+      ar: 'كأس دوري أبطال عريف',
+      en: 'Arif Champions League Cup',
+    },
+    caption: {
+      ar: 'كأس من دوري أبطال عريف.',
+      en: 'A cup from the Arif Champions League.',
+    },
+    category: 'celebrations',
+    featured: false,
+    imageUrl: '/images/gallery/award-3.jpeg',
+  },
+  {
+    id: 'act-14',
+    title: {
+      ar: 'كأس دوري العلمين',
+      en: 'El Alamein League Cup',
+    },
+    caption: {
+      ar: 'كأس من دوري العلمين.',
+      en: 'A cup from the El Alamein League.',
+    },
+    category: 'celebrations',
+    featured: false,
+    imageUrl: '/images/gallery/award-4.jpeg',
   },
 ],
 
@@ -717,7 +846,7 @@ parentsReviews: [
     },
   },
     {
-    id: 'rev-6',
+    id: 'rev-7',
     imageUrl: '/images/reviews/7.jpeg',
     caption: {
       ar: 'من آراء أولياء أمور لاعبي دريمز',
@@ -725,7 +854,7 @@ parentsReviews: [
     },
   },
     {
-    id: 'rev-6',
+    id: 'rev-8',
     imageUrl: '/images/reviews/8.jpeg',
     caption: {
       ar: 'من آراء أولياء أمور لاعبي دريمز',
@@ -733,7 +862,7 @@ parentsReviews: [
     },
   },
     {
-    id: 'rev-6',
+    id: 'rev-9',
     imageUrl: '/images/reviews/9.jpeg',
     caption: {
       ar: 'من آراء أولياء أمور لاعبي دريمز',
@@ -741,7 +870,7 @@ parentsReviews: [
     },
   },
     {
-    id: 'rev-6',
+    id: 'rev-10',
     imageUrl: '/images/reviews/10.jpeg',
     caption: {
       ar: 'من آراء أولياء أمور لاعبي دريمز',

@@ -36,8 +36,8 @@ export const GallerySection: React.FC<GallerySectionProps> = ({ content, lang })
     { id: 'training', label: lang === 'ar' ? 'التدريبات' : 'Training' },
     { id: 'matches', label: lang === 'ar' ? 'المباريات' : 'Matches' },
     { id: 'tournaments', label: lang === 'ar' ? 'البطولات' : 'Tournaments' },
-    { id: 'events', label: lang === 'ar' ? 'الفعاليات' : 'Events' },
-    { id: 'celebrations', label: lang === 'ar' ? 'الاحتفالات' : 'Celebrations' },
+    { id: 'events', label: lang === 'ar' ? 'ملعب الأكاديمية' : 'Academy Pitch' },
+    { id: 'celebrations', label: lang === 'ar' ? 'الجوائز' : 'Awards' },
   ];
 
   const categoryLabel = (cat: ActivityCategory): string => {
