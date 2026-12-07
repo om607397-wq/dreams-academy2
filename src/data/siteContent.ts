@@ -670,7 +670,7 @@ players: [
     },
     category: 'celebrations',
     featured: false,
-    imageUrl: '/images/gallery/award-1.jpg',
+    imageUrl: '/images/gallery/award-3.jpeg',
   },
   {
     id: 'act-12',
@@ -684,7 +684,7 @@ players: [
     },
     category: 'celebrations',
     featured: false,
-    imageUrl: '/images/gallery/award-2.jpg',
+    imageUrl: '/images/gallery/award-4.jpeg',
   },
   {
     id: 'act-13',
@@ -698,7 +698,7 @@ players: [
     },
     category: 'celebrations',
     featured: false,
-    imageUrl: '/images/gallery/award-3.jpg',
+    imageUrl: '/images/gallery/award-1.jpeg',
   },
   {
     id: 'act-14',
@@ -712,7 +712,7 @@ players: [
     },
     category: 'celebrations',
     featured: false,
-    imageUrl: '/images/gallery/award-4.jpg',
+    imageUrl: '/images/gallery/award-2.jpeg',
   },
 ],
 
