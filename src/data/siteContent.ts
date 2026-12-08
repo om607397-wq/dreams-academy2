@@ -330,20 +330,6 @@ coaches: [
   {
     id: 'coach-3',
     name: { ar: 'كابتن نغم', en: 'Captain Nagham' },
-    role: { ar: 'مسؤولة المجموعة الكبيرة', en: 'Senior Squad Supervisor' },
-    responsibilities: {
-      ar: 'الإشراف على المجموعة الكبيرة ومتابعة انتظام اللاعبين ومستواهم، والتنسيق مع الجهاز الفني لضمان سير التدريبات وتحقيق أفضل تطور ممكن للاعبين.',
-      en: 'Supervising the senior squad, monitoring player attendance and development, and coordinating with the coaching staff to ensure effective training sessions.',
-    },
-    bio: {
-      ar: 'مسؤولة المجموعة الكبيرة بأكاديمية دريمز لكرة القدم.',
-      en: 'Senior Squad Supervisor at Dreams Academy Football Club.',
-    },
-    imageUrl: '/images/coaches/coach-3.jpeg',
-  },
-  {
-    id: 'coach-4',
-    name: { ar: 'كابتن فاطمة', en: 'Captain Fatma' },
     role: { ar: 'مسؤولة مجموعة الكيدز', en: 'Kids Squad Supervisor' },
     responsibilities: {
       ar: 'الإشراف على مجموعة الكيدز ومتابعة اللاعبين الصغار، والمساعدة في تنمية مهاراتهم الأساسية وتعليمهم مبادئ كرة القدم في بيئة تدريبية إيجابية.',
@@ -353,8 +339,9 @@ coaches: [
       ar: 'مسؤولة مجموعة الكيدز بأكاديمية دريمز لكرة القدم.',
       en: 'Kids Squad Supervisor at Dreams Academy Football Club.',
     },
-    imageUrl: '/images/coaches/coach-4.jpeg',
+    imageUrl: '/images/coaches/coach-3.jpeg',
   },
+
   {
     id: 'coach-5',
     name: { ar: 'كابتن نور', en: 'Captain Nour' },
